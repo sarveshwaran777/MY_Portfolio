@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #FAF6EE;
+  --color-surface: #EFE9DD;
+  --color-charcoal: #171717;
+  --color-charcoal-card: #242424;
+  --color-ink: #171717;
+  --color-ink-muted: #5A5D66;
+  --color-signal: #790B13;
+
+  --font-display: "Urbanist", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    background-color: #FAF6EE;
+    color: #171717;
+    font-family: var(--font-sans);
+    font-size: 16px;
+  }
+
+  html {
+    background-color: #FAF6EE;
+    color: #171717;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #FAF6EE;
+    color: #171717;
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  ::selection {
+    background-color: #790B13;
+    color: #FAF6EE;
+  }
+
+  :focus-visible {
+    outline: 2px solid #790B13;
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.blueprint-label {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #5A5D66;
+}
+
+.blueprint-label-dark {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #B5B7BF;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee-ribbon {
+  animation: marquee-scroll 28s linear infinite;
+}
+
+.animate-marquee-ribbon:hover {
+  animation-play-state: paused;
+}
+
+.animate-marquee-projects {
+  animation: marquee-scroll 32s linear infinite;
+}
+
+.animate-marquee-projects:hover,
+.animate-marquee-projects:focus-within {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee-ribbon,
+  .animate-marquee-projects {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
