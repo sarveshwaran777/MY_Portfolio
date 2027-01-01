@@ -45,20 +45,20 @@ export function LeadershipSection() {
         }));
 
   return (
-    <div className="mx-auto max-w-[1220px] px-5 sm:px-8">
+    <div className="mx-auto max-w-[1220px] px-4 sm:px-8">
       <motion.section
         ref={sectionRef}
         style={prefersReducedMotion ? undefined : { scale: smoothScale }}
         id="leadership"
-        className="relative origin-top overflow-hidden rounded-[32px] bg-[#EFE9DD] px-5 py-10 text-[#171717] sm:rounded-[38px] sm:px-8 sm:py-12 lg:px-10"
+        className="relative origin-top overflow-hidden rounded-[26px] bg-[#EFE9DD] px-4 py-8 text-[#171717] sm:rounded-[38px] sm:px-8 sm:py-12 lg:px-10"
       >
         {/* Header + Sliding Pill Switcher matching Skills & Portfolio Theme */}
-        <EditorialReveal className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+        <EditorialReveal className="flex flex-col justify-between gap-5 lg:flex-row lg:items-end lg:gap-6">
           <div>
-            <h2 className="font-display text-3xl font-bold tracking-tight text-[#171717] sm:text-5xl">
+            <h2 className="font-display text-2xl font-bold tracking-tight text-[#171717] sm:text-5xl">
               Workflow &amp; <span className="text-[#790B13]">Leadership</span>
             </h2>
-            <p className="mt-2 max-w-xl text-base text-[#5A5D66]">
+            <p className="mt-2 max-w-xl text-sm text-[#5A5D66] sm:text-base">
               {LEADERSHIP_DATA.intro}
             </p>
           </div>
@@ -67,7 +67,7 @@ export function LeadershipSection() {
             <div
               role="tablist"
               aria-label="Switch between workflow steps and leadership practice"
-              className="inline-flex w-fit rounded-full border border-[#171717]/8 bg-[#FCF9F4] p-1.5 shadow-[0_2px_10px_rgba(23,23,23,0.04)]"
+              className="grid w-full grid-cols-2 rounded-full border border-[#171717]/8 bg-[#FCF9F4] p-1 shadow-[0_2px_10px_rgba(23,23,23,0.04)] sm:inline-flex sm:w-fit sm:p-1.5"
             >
               {(
                 [
@@ -83,7 +83,7 @@ export function LeadershipSection() {
                     role="tab"
                     aria-selected={active}
                     onClick={() => setActiveTab(tab.id)}
-                    className={`relative cursor-pointer rounded-full px-4 py-2 text-xs font-semibold transition-colors sm:text-sm ${
+                    className={`relative cursor-pointer rounded-full px-2.5 py-2 text-center text-[11px] font-semibold whitespace-nowrap transition-colors sm:px-4 sm:text-sm ${
                       active ? 'text-white' : 'text-[#5A5D66] hover:text-[#171717]'
                     }`}
                   >
@@ -111,7 +111,7 @@ export function LeadershipSection() {
             animate={{ opacity: 1, y: 0 }}
             exit={prefersReducedMotion ? undefined : { opacity: 0, y: -8 }}
             transition={{ duration: 0.24, ease: EDITORIAL_EASE }}
-            className="relative mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4"
+            className="relative mt-6 grid grid-cols-1 gap-3.5 sm:mt-8 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4"
           >
             {cards.map((card, idx) => (
               <motion.div
@@ -124,7 +124,7 @@ export function LeadershipSection() {
                   ease: EDITORIAL_EASE,
                 }}
                 whileHover={prefersReducedMotion ? undefined : { y: -4 }}
-                className="group relative flex flex-col justify-between rounded-[24px] border border-[#171717]/8 bg-[#FCF9F4] p-6 shadow-[0_6px_20px_rgba(23,23,23,0.04)] transition-all duration-300 hover:border-[#790B13] hover:shadow-[0_18px_36px_rgba(121,11,19,0.12)]"
+                className="group relative flex flex-col justify-between rounded-[20px] border border-[#171717]/8 bg-[#FCF9F4] p-5 shadow-[0_6px_20px_rgba(23,23,23,0.04)] transition-all duration-300 hover:border-[#790B13] hover:shadow-[0_18px_36px_rgba(121,11,19,0.12)] sm:rounded-[24px] sm:p-6"
               >
                 <div>
                   <div className="flex items-center justify-between gap-2">

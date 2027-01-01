@@ -82,9 +82,9 @@ export function ProjectDetailPage() {
     projectIndex < PROJECTS.length - 1 ? PROJECTS[projectIndex + 1] : PROJECTS[0];
 
   return (
-    <main className="mx-auto max-w-[1260px] bg-[#FAF6EE] px-5 pt-8 pb-20 sm:px-8">
+    <main className="mx-auto max-w-[1260px] bg-[#FAF6EE] px-4 pt-4 pb-14 sm:px-8 sm:pt-8 sm:pb-20">
       {/* Breadcrumb */}
-      <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#171717]/10 pb-5">
+      <div className="flex flex-wrap items-center justify-between gap-3 border-b border-[#171717]/10 pb-4 sm:gap-4 sm:pb-5">
         <Link
           to="/#work"
           className="inline-flex items-center gap-2 rounded-full bg-[#EFE9DD] px-4 py-2 text-xs font-semibold text-[#171717] transition-colors hover:bg-[#790B13] hover:text-white"
@@ -101,7 +101,7 @@ export function ProjectDetailPage() {
       </div>
 
       {/* Masthead */}
-      <header className="mt-10 grid grid-cols-1 gap-10 lg:grid-cols-12">
+      <header className="mt-6 grid grid-cols-1 gap-6 sm:mt-10 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-8">
           <div className="inline-flex items-center gap-2 rounded-full bg-[#EFE9DD] px-4 py-1.5">
             <span className="h-2 w-2 rounded-full bg-[#790B13]" />
@@ -110,10 +110,10 @@ export function ProjectDetailPage() {
             </span>
           </div>
 
-          <h1 className="mt-5 font-display text-4xl font-bold leading-tight text-[#171717] sm:text-6xl">
+          <h1 className="mt-4 font-display text-3xl font-bold leading-tight text-[#171717] sm:mt-5 sm:text-6xl">
             {project.title}
           </h1>
-          <p className="mt-3 text-xl font-medium text-[#5A5D66] sm:text-2xl">
+          <p className="mt-2.5 text-lg font-medium text-[#5A5D66] sm:mt-3 sm:text-2xl">
             {project.subtitle}
           </p>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-[#171717] sm:text-lg">

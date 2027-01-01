@@ -57,7 +57,7 @@ function AnimatedRoutes() {
 export function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <div className="min-h-screen bg-[#FAF6EE] text-[#171717]">
+      <div className="min-h-screen overflow-x-clip bg-[#FAF6EE] text-[#171717]">
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-[#790B13] focus:px-5 focus:py-2.5 focus:text-xs focus:font-semibold focus:uppercase focus:text-white"

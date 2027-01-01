@@ -161,7 +161,7 @@ export function ContactSection() {
       ref={contactRef}
       style={prefersReducedMotion ? undefined : { scale: sectionScale }}
       id="contact"
-      className="mx-2 mb-8 origin-top rounded-[32px] bg-[#EFE9DD] px-5 py-9 sm:mx-4 sm:mb-10 sm:rounded-[38px] sm:px-8 sm:py-11 lg:px-12"
+      className="mx-2 mb-6 origin-top rounded-[26px] bg-[#EFE9DD] px-4 py-7 sm:mx-4 sm:mb-10 sm:rounded-[38px] sm:px-8 sm:py-11 lg:px-12"
     >
       <div className="mx-auto max-w-[1140px]">
         <EditorialReveal className="grid grid-cols-1 items-stretch gap-7 lg:grid-cols-12">
@@ -221,7 +221,7 @@ export function ContactSection() {
                 )}
               </div>
 
-              <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+              <div className="grid grid-cols-1 gap-2 min-[400px]:grid-cols-2 sm:grid-cols-2">
                 {SITE_CONFIG.socialLinks.map((link) => {
                   const isExternal = link.id !== 'email' && link.id !== 'phone';
                   return link.isConfigured && link.href ? (
@@ -250,7 +250,7 @@ export function ContactSection() {
           </div>
 
           {/* Right: Compact White Rounded Contact Form */}
-          <div className="rounded-[24px] border border-[#171717]/8 bg-[#FCF9F4] p-5 text-[#171717] shadow-[0_12px_32px_rgba(23,23,23,0.05)] sm:p-6 lg:col-span-7">
+          <div className="rounded-[20px] border border-[#171717]/8 bg-[#FCF9F4] p-4 text-[#171717] shadow-[0_12px_32px_rgba(23,23,23,0.05)] sm:rounded-[24px] sm:p-6 lg:col-span-7">
             <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[#171717]/10 pb-3">
               <span className="font-display text-base font-bold text-[#171717] sm:text-lg">
                 Send a Message

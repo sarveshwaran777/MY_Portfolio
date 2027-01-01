@@ -26,26 +26,26 @@ export function SelectedWorkSection() {
     <section
       ref={workRef}
       id="work"
-      className="bg-[#FAF6EE] pt-10 pb-14 sm:pt-12 sm:pb-16"
+      className="bg-[#FAF6EE] pt-8 pb-11 sm:pt-12 sm:pb-16"
     >
-      <div className="mx-auto max-w-[1220px] px-5 sm:px-8">
+      <div className="mx-auto max-w-[1220px] px-4 sm:px-8">
         {/* Header Row: Left Display Title + Right Controls & "See All" Pill */}
-        <EditorialReveal className="flex flex-wrap items-end justify-between gap-5">
+        <EditorialReveal className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <h2 className="font-display text-3xl font-bold leading-[1.1] tracking-tight text-[#171717] sm:text-5xl">
+            <h2 className="font-display text-2xl font-bold leading-[1.12] tracking-tight text-[#171717] sm:text-5xl">
               Let&apos;s Have a Look at
               <br />
               my <span className="text-[#790B13]">Portfolio</span>
             </h2>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2.5 sm:gap-3">
             <motion.button
               type="button"
               whileTap={prefersReducedMotion ? undefined : { scale: 0.96 }}
               onClick={() => setIsPaused((prev) => !prev)}
               aria-label={isPaused ? 'Resume project reel' : 'Pause project reel'}
-              className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#171717]/15 bg-[#EFE9DD] px-4 py-2.5 text-xs font-semibold text-[#171717] transition-colors hover:border-[#790B13] hover:text-[#790B13] sm:text-sm"
+              className="inline-flex cursor-pointer items-center gap-1.5 rounded-full border border-[#171717]/15 bg-[#EFE9DD] px-3.5 py-2 text-xs font-semibold text-[#171717] transition-colors hover:border-[#790B13] hover:text-[#790B13] sm:px-4 sm:py-2.5 sm:text-sm"
             >
               {isPaused ? (
                 <>
@@ -63,24 +63,24 @@ export function SelectedWorkSection() {
             <motion.div whileTap={prefersReducedMotion ? undefined : { scale: 0.96 }}>
               <Link
                 to="/work"
-                className="group inline-flex items-center gap-2 rounded-full bg-[#790B13] px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#171717] sm:px-6 sm:py-3"
+                className="group inline-flex items-center gap-1.5 rounded-full bg-[#790B13] px-4 py-2 text-xs font-semibold text-white transition-colors hover:bg-[#171717] sm:gap-2 sm:px-6 sm:py-3 sm:text-sm"
               >
                 <span>See All (04)</span>
-                <ArrowUpRight className="h-4 w-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <ArrowUpRight className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 sm:h-4 sm:w-4" />
               </Link>
             </motion.div>
           </div>
         </EditorialReveal>
 
         {/* Contained 4-Project Marquee Track aligned with page margins */}
-        <div className="relative mt-8 overflow-x-auto sm:overflow-hidden">
+        <div className="relative mt-6 overflow-hidden sm:mt-8">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 left-0 z-20 hidden w-10 bg-gradient-to-r from-[#FAF6EE] to-transparent sm:block"
+            className="pointer-events-none absolute inset-y-0 left-0 z-20 w-5 bg-gradient-to-r from-[#FAF6EE] to-transparent sm:w-10"
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 right-0 z-20 hidden w-10 bg-gradient-to-l from-[#FAF6EE] to-transparent sm:block"
+            className="pointer-events-none absolute inset-y-0 right-0 z-20 w-5 bg-gradient-to-l from-[#FAF6EE] to-transparent sm:w-10"
           />
 
           <motion.div
@@ -103,7 +103,7 @@ export function SelectedWorkSection() {
                       to={`/work/${project.slug}`}
                       tabIndex={dup === 1 ? -1 : undefined}
                       aria-label={`Open full case study for ${project.title}`}
-                      className="group relative block w-[265px] shrink-0 overflow-hidden rounded-[22px] bg-[#EFE9DD] shadow-[0_8px_22px_rgba(23,23,23,0.06)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_18px_36px_rgba(121,11,19,0.16)] sm:w-[340px] lg:w-[380px]"
+                      className="group relative block w-[275px] shrink-0 overflow-hidden rounded-[20px] bg-[#EFE9DD] shadow-[0_8px_22px_rgba(23,23,23,0.06)] transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_18px_36px_rgba(121,11,19,0.16)] sm:w-[340px] sm:rounded-[22px] lg:w-[380px]"
                     >
                       <div className="relative aspect-[16/10] w-full overflow-hidden bg-[#E6DFD1]">
                         <img

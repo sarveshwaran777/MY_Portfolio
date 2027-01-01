@@ -34,9 +34,9 @@ export function WorkIndexPage() {
         );
 
   return (
-    <main className="min-h-screen bg-[#FAF6EE] pt-8 pb-20 text-[#171717]">
+    <main className="min-h-screen bg-[#FAF6EE] pt-4 pb-16 text-[#171717] sm:pt-8 sm:pb-20">
       {/* Dark Rounded Archive Header */}
-      <div className="mx-2 rounded-[36px] bg-[#171717] px-5 py-12 text-white sm:mx-4 sm:rounded-[44px] sm:px-10 lg:px-14">
+      <div className="mx-2 rounded-[26px] bg-[#171717] px-4 py-8 text-white sm:mx-4 sm:rounded-[44px] sm:px-10 sm:py-12 lg:px-14">
         <div className="mx-auto max-w-[1260px]">
           <Link
             to="/"
@@ -46,16 +46,16 @@ export function WorkIndexPage() {
             <span>Back to Home</span>
           </Link>
 
-          <div className="mt-6 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+          <div className="mt-5 flex flex-col justify-between gap-4 sm:mt-6 lg:flex-row lg:items-end">
             <div>
               <span className="font-mono text-xs uppercase tracking-wider text-[#E06D76]">
                 Complete Project Archive
               </span>
-              <h1 className="mt-2 font-display text-4xl font-bold leading-tight sm:text-5xl">
+              <h1 className="mt-2 font-display text-3xl font-bold leading-tight sm:text-5xl">
                 Selected <span className="text-[#E06D76]">Projects</span> (01–04)
               </h1>
             </div>
-            <p className="max-w-md text-base leading-relaxed text-[#B5B7BF]">
+            <p className="max-w-md text-sm leading-relaxed text-[#B5B7BF] sm:text-base">
               Preview, description, and features upfront — open any entry for its full
               case study, schematic, visual plates, and technical breakdown.
             </p>
@@ -84,7 +84,7 @@ export function WorkIndexPage() {
       </div>
 
       {/* Rounded Project Cards */}
-      <div className="mx-auto mt-10 max-w-[1260px] space-y-6 px-5 sm:px-8">
+      <div className="mx-auto mt-8 max-w-[1260px] space-y-5 px-4 sm:mt-10 sm:space-y-6 sm:px-8">
         {visibleProjects.map((project, idx) => {
           const hasRealPreview = !project.coverAsset.isPlaceholder;
           const previewFeatures = getPreviewFeatures(project);
@@ -93,7 +93,7 @@ export function WorkIndexPage() {
             <EditorialReveal
               key={project.id}
               delay={0.03 * idx}
-              className="rounded-[30px] border border-[#171717]/10 bg-[#EFE9DD] p-6 transition-colors hover:border-[#790B13] sm:p-8"
+              className="rounded-[24px] border border-[#171717]/10 bg-[#EFE9DD] p-4 transition-colors hover:border-[#790B13] sm:rounded-[30px] sm:p-8"
             >
               <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
                 {hasRealPreview ? (

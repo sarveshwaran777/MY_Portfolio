@@ -37,16 +37,16 @@ export function Footer() {
   };
 
   return (
-    <footer className="rounded-t-[36px] bg-[#171717] pt-14 pb-8 text-white sm:rounded-t-[44px]">
-      <div className="mx-auto max-w-[1260px] px-5 sm:px-8">
+    <footer className="rounded-t-[28px] bg-[#171717] pt-10 pb-7 text-white sm:rounded-t-[44px] sm:pt-14 sm:pb-8">
+      <div className="mx-auto max-w-[1260px] px-4 sm:px-8">
         {/* Top Row matching Reference Image 5 ("Let's Connect there" + CTA Pill) */}
-        <div className="flex flex-wrap items-center justify-between gap-5 border-b border-white/10 pb-8">
-          <h2 className="font-display text-3xl font-bold tracking-tight sm:text-5xl">
+        <div className="flex flex-wrap items-center justify-between gap-4 border-b border-white/10 pb-6 sm:gap-5 sm:pb-8">
+          <h2 className="font-display text-2xl font-bold tracking-tight sm:text-5xl">
             Let&apos;s Connect there
           </h2>
           <a
             href={emailLink?.href || '#contact'}
-            className="inline-flex items-center gap-2 rounded-full bg-[#790B13] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#FAF6EE] hover:text-[#171717]"
+            className="inline-flex items-center gap-2 rounded-full bg-[#790B13] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#FAF6EE] hover:text-[#171717] sm:px-6 sm:py-3 sm:text-sm"
           >
             <span>Contact Me</span>
             <ArrowUpRight className="h-4 w-4" />
@@ -54,9 +54,9 @@ export function Footer() {
         </div>
 
         {/* Middle 4-Column Grid matching Reference Image 6 */}
-        <div className="grid grid-cols-1 gap-10 border-b border-white/10 py-10 sm:grid-cols-2 lg:grid-cols-12">
+        <div className="grid grid-cols-2 gap-7 border-b border-white/10 py-8 sm:gap-10 sm:py-10 lg:grid-cols-12">
           {/* Brand Bio & Social Icons */}
-          <div className="lg:col-span-4">
+          <div className="col-span-2 lg:col-span-4">
             <div className="flex items-center gap-2.5">
               <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#790B13] font-display text-lg font-extrabold text-white">
                 S
@@ -114,7 +114,7 @@ export function Footer() {
           </div>
 
           {/* Navigation Column */}
-          <div className="lg:col-span-2">
+          <div className="col-span-1 lg:col-span-2">
             <h3 className="text-sm font-semibold text-[#E06D76]">Navigation</h3>
             <ul className="mt-4 space-y-2.5 text-sm text-[#D1D3DB]">
               <li>
@@ -165,9 +165,9 @@ export function Footer() {
           </div>
 
           {/* Contact Column */}
-          <div className="lg:col-span-3">
+          <div className="col-span-1 lg:col-span-3">
             <h3 className="text-sm font-semibold text-[#E06D76]">Contact</h3>
-            <ul className="mt-4 space-y-2.5 text-sm text-[#D1D3DB]">
+            <ul className="mt-4 space-y-2.5 text-xs text-[#D1D3DB] sm:text-sm">
               {phoneLink?.href && (
                 <li>
                   <a
@@ -182,7 +182,7 @@ export function Footer() {
                 <li>
                   <a
                     href={emailLink.href}
-                    className="transition-colors hover:text-[#E06D76]"
+                    className="break-all transition-colors hover:text-[#E06D76] sm:break-normal"
                   >
                     {emailLink.handle}
                   </a>
@@ -218,7 +218,7 @@ export function Footer() {
           </div>
 
           {/* Quick Email Launcher matching Reference Image 6 right column */}
-          <div className="lg:col-span-3">
+          <div className="col-span-2 lg:col-span-3">
             <h3 className="text-sm font-semibold text-[#E06D76]">
               Start a Quick Email
             </h3>

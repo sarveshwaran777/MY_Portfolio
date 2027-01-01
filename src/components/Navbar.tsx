@@ -90,15 +90,44 @@ export function Navbar() {
       <header
         className={`sticky top-0 z-40 w-full transition-colors duration-200 ${
           scrolled
-            ? 'bg-[#FAF6EE]/70 backdrop-blur-md'
+            ? 'bg-[#FAF6EE]/80 backdrop-blur-md'
             : 'bg-transparent'
         }`}
       >
-        <div className="mx-auto flex max-w-[1220px] items-center justify-end px-5 py-3 sm:px-8 lg:justify-center">
-          {/* Centered Evenly Spaced Navigation Links (Desktop) */}
+        <div className="mx-auto flex max-w-[1220px] items-center justify-between px-4 py-2.5 sm:px-8 md:justify-center md:py-3">
+          {/* Compact Text Nav on Mobile (< md) + Menu Drawer Trigger */}
+          <nav
+            aria-label="Mobile quick navigation"
+            className="flex items-center gap-3.5 sm:gap-5 md:hidden"
+          >
+            {[
+              { label: 'Home', sectionId: 'hero' },
+              { label: 'Projects', sectionId: 'work' },
+              { label: 'About', sectionId: 'about' },
+              { label: 'Contact', sectionId: 'contact' },
+            ].map((item) => {
+              const isActive = activeSection === item.sectionId;
+              return (
+                <button
+                  key={item.sectionId}
+                  type="button"
+                  onClick={() => handleSectionNavigation(item.sectionId)}
+                  className={`cursor-pointer bg-transparent py-1 text-[13px] transition-colors ${
+                    isActive
+                      ? 'font-semibold text-[#790B13]'
+                      : 'font-medium text-[#171717]/75 hover:text-[#790B13]'
+                  }`}
+                >
+                  {item.label}
+                </button>
+              );
+            })}
+          </nav>
+
+          {/* Centered Evenly Spaced Navigation Links (Tablet & Desktop) */}
           <nav
             aria-label="Primary navigation"
-            className="hidden items-center gap-8 lg:flex xl:gap-10"
+            className="hidden items-center gap-6 md:flex lg:gap-9 xl:gap-10"
           >
             {NAV_ITEMS.map((item) => {
               const isActive = activeSection === item.sectionId;
@@ -125,7 +154,7 @@ export function Navbar() {
             onClick={() => setMobileOpen(true)}
             aria-label="Open navigation menu"
             aria-expanded={mobileOpen}
-            className="inline-flex h-8 w-8 cursor-pointer items-center justify-center bg-transparent text-[#171717] transition-colors hover:text-[#790B13] lg:hidden"
+            className="inline-flex h-8 w-8 shrink-0 cursor-pointer items-center justify-end bg-transparent text-[#171717] transition-colors hover:text-[#790B13] md:hidden"
           >
             <Menu className="h-5 w-5" />
           </button>
@@ -142,7 +171,7 @@ export function Navbar() {
             role="dialog"
             aria-modal="true"
             aria-label="Mobile navigation"
-            className="fixed inset-0 z-50 flex flex-col justify-between bg-[#FAF6EE] px-6 py-6 text-[#171717] lg:hidden"
+            className="fixed inset-0 z-50 flex flex-col justify-between bg-[#FAF6EE] px-6 py-6 text-[#171717] md:hidden"
           >
             <div className="flex items-center justify-between border-b border-[#171717]/10 pb-4">
               <span className="font-display text-base font-bold text-[#171717]">
